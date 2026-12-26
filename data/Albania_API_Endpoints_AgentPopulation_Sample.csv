@@ -1,0 +1,19 @@
+url,title,service,host,country,category,subcategory,format,tags,last_tested
+https://opendata.gov.al/api/Treasure/2025-10-17/json,Thesari,opendata.gov.al,opendata.gov.al,AL,Statistics & Economy,,json,no-key|json,2026-12-16
+https://opendata.gov.al/api/Treasure/2025-11-06/xml,Thesari,opendata.gov.al,opendata.gov.al,AL,Statistics & Economy,,xml,no-key|xml,2026-12-16
+https://opendata.gov.al/api/Treasure/2025-06-11/csv,Thesari,opendata.gov.al,opendata.gov.al,AL,Statistics & Economy,,csv,no-key|csv,2026-12-26
+https://opendata.gov.al/api/Treasure/2025-08-20/json,Thesari,opendata.gov.al,opendata.gov.al,AL,Statistics & Economy,,json,no-key|json,2026-12-16
+https://opendata.gov.al/api/Treasure/2025-12-05/json,Thesari,opendata.gov.al,opendata.gov.al,AL,Statistics & Economy,,json,no-key|json,2026-12-16
+https://opendata.gov.al/api/Treasure/2025-08-08/json,Thesari,opendata.gov.al,opendata.gov.al,AL,Statistics & Economy,,json,no-key|json,2026-12-16
+https://opendata.gov.al/api/Treasure/2025-11-14/csv,Thesari,opendata.gov.al,opendata.gov.al,AL,Statistics & Economy,,csv,no-key|csv,2026-12-26
+https://opendata.gov.al/api/Treasure/2025-05-30/xml,Thesari,opendata.gov.al,opendata.gov.al,AL,Statistics & Economy,,xml,no-key|xml,2026-12-16
+https://opendata.gov.al/api/Treasure/2025-07-28/xml,Thesari,opendata.gov.al,opendata.gov.al,AL,Statistics & Economy,,xml,no-key|xml,2026-12-16
+https://opendata.gov.al/api/Treasure/2025-01-08/xml,Thesari,opendata.gov.al,opendata.gov.al,AL,Statistics & Economy,,xml,no-key|xml,2026-12-16
+https://opendata.gov.al/api/PublicInvestments/10-2025/json,Realizimi i investimeve publike,opendata.gov.al,opendata.gov.al,AL,Statistics & Economy,,json,no-key|json,2026-12-16
+https://opendata.gov.al/api/PublicInvestments/10-2025/csv,Realizimi i investimeve publike,opendata.gov.al,opendata.gov.al,AL,Statistics & Economy,,csv,no-key|csv,2026-12-16
+https://opendata.gov.al/api/PublicInvestments/12-2025/csv,Realizimi i investimeve publike,opendata.gov.al,opendata.gov.al,AL,Statistics & Economy,,csv,no-key|csv,2026-12-16
+https://opendata.gov.al/api/PublicInvestments/12-2025/json,Realizimi i investimeve publike,opendata.gov.al,opendata.gov.al,AL,Statistics & Economy,,json,no-key|json,2026-12-16
+https://opendata.gov.al/api/PublicInvestments/03-2026/csv,Realizimi i investimeve publike,opendata.gov.al,opendata.gov.al,AL,Statistics & Economy,,csv,no-key|csv,2026-12-16
+https://opendata.gov.al/api/PublicInvestments/02-2026/csv,Realizimi i investimeve publike,opendata.gov.al,opendata.gov.al,AL,Statistics & Economy,,csv,no-key|csv,2026-12-16
+https://opendata.gov.al/api/PublicInvestments/11-2025/csv,Realizimi i investimeve publike,opendata.gov.al,opendata.gov.al,AL,Statistics & Economy,,csv,no-key|csv,2026-12-16
+https://opendata.gov.al/api/PublicInvestments/03-2026/json,Realizimi i investimeve publike,opendata.gov.al,opendata.gov.al,AL,Statistics & Economy,,json,no-key|json,2026-12-16

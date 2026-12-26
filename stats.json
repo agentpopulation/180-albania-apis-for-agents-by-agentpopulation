@@ -1,0 +1,34 @@
+{
+ "repo": "18-albania-apis-for-agents-by-agentpopulation",
+ "title": "Albania API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 18,
+ "unique_urls": 18,
+ "services": 1,
+ "formats": {
+  "json": 7,
+  "xml": 4,
+  "csv": 7
+ },
+ "categories": {
+  "Statistics & Economy": 18
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `AL` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Albania_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 18
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
